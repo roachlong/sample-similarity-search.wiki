@@ -21,8 +21,8 @@ pip install seaborn
 pip install scikit-learn
 ```
 
-## Launch Jupyter Notebook
-Check that you're in your virtual environment and start notebook.
+## Jupyter Notebook
+To launch Jupyter with AI packages check that you're in your virtual environment and start notebook.
 ```
 conda activate ai_env
 python -m notebook
