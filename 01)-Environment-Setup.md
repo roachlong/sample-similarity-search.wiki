@@ -6,13 +6,24 @@ cd sample-similarity-search
 git status
 ```
 
-## Python
-On Mac we can install Python with ```brew install python``` and on Windows you can follow the instructions [here](https://www.geeksforgeeks.org/how-to-install-python-on-windows) to download and run the installer.
+## Anaconda
+Start by submitting a request to download Anaconda from [here](https://www.anaconda.com/download).  You'll receive an email with the download link to select the installation package for your operating system.
 
-Then we need to make sure the following packages are installed, which you may want to run in a python virtual environment.
+Then we need to make sure the following packages are installed, which you may want to run in a conda virtual environment.
 ```
-python3 -m venv venv
-venv/bin/pip3 install faker
-venv/bin/pip3 install numpy
-venv/bin/pip3 install psycopg
+conda create -n ai_env
+conda activate ai_env
+conda install tensorflow
+conda install notebook
+pip install pandas
+pip install matplotlib
+pip install seaborn
+pip install scikit-learn
+```
+
+## Launch Jupyter Notebook
+Check that you're in your virtual environment and start notebook.
+```
+conda activate ai_env
+python -m notebook
 ```
