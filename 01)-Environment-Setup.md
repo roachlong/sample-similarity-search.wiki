@@ -19,6 +19,8 @@ pip install pandas
 pip install matplotlib
 pip install seaborn
 pip install scikit-learn
+conda install -c conda-forge ipywidgets
+conda install -c conda-forge jupyter_contrib_nbextensions
 ```
 
 ## Jupyter Notebook
