@@ -15,6 +15,7 @@ conda create -n ai_env
 conda activate ai_env
 conda install tensorflow
 conda install notebook
+conda install pip
 pip install pandas
 pip install matplotlib
 pip install seaborn
