@@ -4,3 +4,5 @@ git clone https://github.com/roachlong/sample-similarity-search.git
 cd sample-similarity-search
 git status
 ```
+
+[<Back](https://github.com/roachlong/sample-similarity-search/wiki/Home) <div align="right">[Next>](https://github.com/roachlong/sample-similarity-search/wiki/02\)-Visual-Studio-Code)</div>
