@@ -5,4 +5,4 @@ Not required, but recommended and very easy to use. On Mac you can install with 
 
 Then from the VS Code Explorer tab click Open Folder and navigate to your local sample-similarity-search repository location and select the folder.
 
-[<Back](https://github.com/roachlong/sample-similarity-search/wiki/02\)-Visual-Studio-Code) <div align="right">[Next>](https://github.com/roachlong/sample-similarity-search/wiki/03\)-Anaconda)</div>
+[<Back](https://github.com/roachlong/sample-similarity-search/wiki/01\)-Clone-the-Repository) <div align="right">[Next>](https://github.com/roachlong/sample-similarity-search/wiki/03\)-Anaconda)</div>
