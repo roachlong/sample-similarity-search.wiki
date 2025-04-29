@@ -1,6 +1,6 @@
 Ensure you have Conda installed: ```conda --version```
 
-If not, you can submit a request to download Anaconda from [here](https://www.anaconda.com/download)].  You'll receive an email with the download link to select the installation package for your operating system.
+If not, you can submit a request to download Anaconda from [here](https://www.anaconda.com/download).  You'll receive an email with the download link to select the installation package for your operating system.
 
 And then open a terminal (inside VS Code or your system terminal) to create a virtual environment:
 ```
