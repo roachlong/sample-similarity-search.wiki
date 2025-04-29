@@ -7,4 +7,4 @@ mkdir -p data/archived data/processed data/models data/scaler
 python property_trainer.py
 ```
 
-[<Back](https://github.com/roachlong/sample-similarity-search/wiki/13\)-Load-Data) <div align="right">[Next>](https://github.com/roachlong/sample-similarity-search/wiki/15\)-Model-Training)</div>
+[<Back](https://github.com/roachlong/sample-similarity-search/wiki/13\)-Load-Data) <div align="right">[Next>](https://github.com/roachlong/sample-similarity-search/wiki/15\)-Search-Data)</div>
