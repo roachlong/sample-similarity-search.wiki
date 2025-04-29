@@ -57,4 +57,4 @@ export DATABASE_URL="postgresql://root@localhost:26257/defaultdb?sslmode=disable
 python property_search.py
 ```
 
-[<Back](https://github.com/roachlong/sample-similarity-search/wiki/14\)-Model-Training) <div align="right">[Next>](https://github.com/roachlong/sample-similarity-search/wiki/Home)</div>
+[<Back](https://github.com/roachlong/sample-similarity-search/wiki/14\)-Model-Training)
