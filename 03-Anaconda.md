@@ -14,4 +14,4 @@ conda activate tf-macos
       - tensorflow-metal
 ```
 
-[<Back](https://github.com/roachlong/sample-similarity-search/wiki/02\)-Visual-Studio_Code) <div align="right">[Next>](https://github.com/roachlong/sample-similarity-search/wiki/04\)-Test-the-Installation)</div>
+[<Back](https://github.com/roachlong/sample-similarity-search/wiki/02\)-Visual-Studio-Code) <div align="right">[Next>](https://github.com/roachlong/sample-similarity-search/wiki/04\)-Test-the-Installation)</div>
