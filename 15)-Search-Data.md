@@ -1,4 +1,4 @@
-Once the raw property data is loaded we can start populating information we'll need for our client app.  We'll start with a list of locations based on the municipalities from our source data.
+Once the raw property data is loaded we can create additional tables that we'll need for our client app.  We'll start with a list of locations based on the municipalities from our source data.
 ```
 cockroach sql --url "$conn_str" -e """
 CREATE TABLE property_location AS
